@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+Contact Manager
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application to manage personal contacts. Frontend built with React, backend with Node.js + Express, and MongoDB for storage.
 
-## Available Scripts
+Features:
+- Add new contacts (name, phone, optional email)
+- View all contacts
+- Delete contacts
+- Persistent storage using MongoDB
+- Simple, responsive interface
 
-In the project directory, you can run:
+Folder Structure:
+contact-manager/
+  frontend/   - React frontend
+  backend/    - Node.js + Express backend
+  .gitignore  - Ignored files
+  README.md   - This file
 
-### `npm start`
+Installation:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Backend:
+1. Open terminal in backend folder
+2. Run: npm install
+3. Create .env file with:
+   PORT=5000
+   MONGO_URI=your_mongodb_connection_string
+4. Start server: npm start
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Frontend:
+1. Open terminal in frontend folder
+2. Run: npm install
+3. Start React app: npm start
+4. Open browser at http://localhost:3000
 
-### `npm test`
+Usage:
+1. Add contacts using the form
+2. View contacts under "Your Contacts"
+3. Delete contacts using the delete button
+4. Contacts are saved in MongoDB and persist on reload
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Notes:
+- Make sure backend is running before frontend
+- Update API URL in frontend if backend port is different
 
-### `npm run build`
+Technologies:
+- Frontend: React, CSS
+- Backend: Node.js, Express
+- Database: MongoDB
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+License:
+MIT License
